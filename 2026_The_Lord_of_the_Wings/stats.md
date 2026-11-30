@@ -28,6 +28,9 @@ Also, as I have to use AI in my daily work, this feel strange to actually code a
 |8|I|107|0|6h 18m 40s 121ms|20m 59s 380ms|
 |8|II|101|0|6h 45m 50s 085ms|48m 09s 344ms|
 |8|III|76|75|7h 30m 35s 331ms|1h 32m 54s 590ms|
+|10|I|33|18|26m 16s 113ms|26m 15s 908ms|
+|10|II|29|72|34m 57s 060ms|34m 56s 855ms|
+|10|III|206|0|23d 08h 46m 05s 422ms|23d 08h 46m 05s 217ms|
 |13|I|131|0|1d 09h 21m 56s 229ms|1d 02h 25m 02s 560ms|
 |13|II|118|0|1d 10h 11m 54s 970ms|1d 03h 15m 01s 301ms|
 |13|III|116|35|1d 17h 56m 52s 886ms|1d 10h 59m 59s 217ms|
@@ -77,3 +80,5 @@ Q16P3 finally gave me an answer after 28h and 25min :rofl:. A couple of minutes 
 Q19 was nice to use a few new functions like zip_longest (it's not mandatory, but it's fun to test new stuff) or reduce.
 
 Well Q20 is not beautiful, but it works. A bad copy-paste costed me a few hours as I put P3 aside and couldn't come back to it for some time. Now it's time to fill the gaps in the other quests!
+
+Yeay! I finally took some time and manage to solve Q10P3. It runs in less than 2sec, which is fine. Even P2 went down from ~10sec to ~0.6sec with the non-bruteforce approach. Not sure I'll have time to tackle the other remaining parts soon as AOC is starting tomorrow.
